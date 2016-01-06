@@ -10,3 +10,4 @@
 Looking for an easy way to contribute?
 * Finish the blockchain.info driver over https://jsonp.afeld.me/
 * https://bitcoin.toshi.io/ blockchain driver
+* Driver that queries bitcoind
