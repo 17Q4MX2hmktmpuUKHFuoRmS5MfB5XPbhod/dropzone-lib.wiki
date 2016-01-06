@@ -9,3 +9,4 @@
 
 Extra Credit?
 * Finish the blockchain.info driver over https://jsonp.afeld.me/
+* https://bitcoin.toshi.io/ blockchain driver
