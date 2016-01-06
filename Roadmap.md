@@ -7,6 +7,6 @@
 * GUI. Investigate https://www.npmjs.com/package/level-browserify for caching
 
 
-Extra Credit?
+Looking for an easy way to contribute?
 * Finish the blockchain.info driver over https://jsonp.afeld.me/
 * https://bitcoin.toshi.io/ blockchain driver
