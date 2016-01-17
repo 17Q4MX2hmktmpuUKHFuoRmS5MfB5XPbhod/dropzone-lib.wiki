@@ -7,7 +7,7 @@
 * Resolve @loon3's [TXID encoding](https://github.com/loon3/dz-view/blob/master/example-txs.md) bug (perhaps affecting addresses as well)
 * Renovate the Ruby and javascript session to consolidate session authentication from the recipient into a single message
 * Implement the the spv driver
-* GUI. Investigate https://www.npmjs.com/package/level-browserify for caching
+* GUI. Investigate https://www.npmjs.com/package/level-browserify for caching and https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity#Tools_for_generating_SRI_hashes
 
 
 Looking for an easy way to contribute?
