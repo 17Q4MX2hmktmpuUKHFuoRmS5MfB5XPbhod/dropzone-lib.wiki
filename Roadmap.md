@@ -12,4 +12,5 @@
 
 Looking for an easy way to contribute?
 * Finish the blockchain.info driver over https://jsonp.afeld.me/
+* Implement a https://www.biteasy.com/ driver
 * Driver that queries bitcoind
