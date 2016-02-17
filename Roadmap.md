@@ -1,5 +1,6 @@
 # Roadmap
 * Check that the tip is being returned by the drivers
+* Add a blockHeight() method to the drivers
 * Fix the bugs and todos.
 * Resolve @loon3's [TXID encoding](https://github.com/loon3/dz-view/blob/master/example-txs.md) bug (perhaps affecting addresses as well)
 * Renovate the Ruby and javascript session to consolidate session authentication from the recipient into a single message
