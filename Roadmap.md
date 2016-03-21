@@ -1,8 +1,7 @@
 # Roadmap
 * Check that the tip is being returned by the drivers
-* Add a blockHeight() method to the drivers (maybe network stats/info)
+* Add a blockHeight() method to the drivers (maybe network stats/info, or getBlock(0)).
 * Fix the bugs and todos.
-* Resolve @loon3's [TXID encoding](https://github.com/loon3/dz-view/blob/master/example-txs.md) bug (perhaps affecting addresses as well)
 * GUI. Investigate https://www.npmjs.com/package/level-browserify for caching and https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity#Tools_for_generating_SRI_hashes
 
 
