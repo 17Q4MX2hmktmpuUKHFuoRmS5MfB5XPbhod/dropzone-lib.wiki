@@ -5,7 +5,7 @@
 
 
 Looking for an easy way to contribute?
-* Finish the blockchain.info driver over https://jsonp.afeld.me/
+* Finish the blockchain.info driver over https://jsonp.afeld.me/ (or just support url parameters for all drivers...)
 * Implement a https://www.biteasy.com/ driver
 * Driver that queries bitcoind
 * Implement the the spv driver
